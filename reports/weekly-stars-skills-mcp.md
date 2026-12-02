@@ -1,6 +1,6 @@
 # Weekly GitHub Stars: Skills and MCP
 
-Generated at: 2026-12-01T16:26:29.515Z
+Generated at: 2026-12-02T21:52:18.295Z
 Window: Star History's current weekly activity window at generation time.
 Source: Star History API weekly_activity.new_stars.
 Intro: repository metadata description, shortened for table display.
