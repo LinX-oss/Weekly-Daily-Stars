@@ -1,7 +1,7 @@
 # Daily GitHub Stars: Skills and MCP
 
-Generated at: 2026-12-18T05:44:43.073Z
-Window: 2026-12-17T05:44:43.073Z to 2026-12-18T05:44:43.073Z.
+Generated at: 2026-12-19T05:35:27.053Z
+Window: 2026-12-18T05:35:27.053Z to 2026-12-19T05:35:27.053Z.
 Source: GitHub stargazers API, counted from generatedAt minus 24 hours.
 Intro: repository metadata description, shortened for table display.
 
