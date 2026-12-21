@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-20T05:29:16.459Z",
-  "dailySince": "2026-12-19T05:29:16.459Z",
+  "generatedAt": "2026-12-21T06:01:13.295Z",
+  "dailySince": "2026-12-20T06:01:13.295Z",
   "requestedWindow": "all",
   "sources": {
     "weeklyStars": "Star History API weekly_activity.new_stars",
@@ -13,9 +13,9 @@
       "name": "modelcontextprotocol/servers",
       "github": "https://github.com/modelcontextprotocol/servers",
       "starHistory": "https://www.star-history.com/modelcontextprotocol/servers",
-      "weeklyStars": 265,
+      "weeklyStars": 261,
       "weeklyPushes": 1,
-      "totalStars": 93016,
+      "totalStars": 93028,
       "description": "Model Context Protocol Reference Servers",
       "intro": "Model Context Protocol Reference Servers",
       "topics": [],
@@ -24,7 +24,7 @@
       "dailyStars": null,
       "dailyScannedPages": 0,
       "dailySource": "github.com stargazers API",
-      "dailySince": "2026-12-19T05:29:16.459Z",
+      "dailySince": "2026-12-20T06:01:13.295Z",
       "dailyError": "403 Forbidden for https://api.github.com/repos/modelcontextprotocol/servers/stargazers?per_page=100&page=931: {\"message\":\"Resource not accessible by integration\",\"documentation_url\":\"https://docs.github.com/rest/activity/starring#list-stargazers\",\"status\":\"403\"}"
     },
     {
@@ -32,9 +32,9 @@
       "name": "punkpeye/awesome-mcp-servers",
       "github": "https://github.com/punkpeye/awesome-mcp-servers",
       "starHistory": "https://www.star-history.com/punkpeye/awesome-mcp-servers",
-      "weeklyStars": 334,
+      "weeklyStars": 310,
       "weeklyPushes": 0,
-      "totalStars": 99368,
+      "totalStars": 99398,
       "description": "A collection of MCP servers.",
       "intro": "A collection of MCP servers.",
       "topics": [
@@ -46,7 +46,7 @@
       "dailyStars": null,
       "dailyScannedPages": 0,
       "dailySource": "github.com stargazers API",
-      "dailySince": "2026-12-19T05:29:16.459Z",
+      "dailySince": "2026-12-20T06:01:13.295Z",
       "dailyError": "403 Forbidden for https://api.github.com/repos/punkpeye/awesome-mcp-servers/stargazers?per_page=100&page=994: {\"message\":\"Resource not accessible by integration\",\"documentation_url\":\"https://docs.github.com/rest/activity/starring#list-stargazers\",\"status\":\"403\"}"
     },
     {
@@ -54,9 +54,9 @@
       "name": "ChromeDevTools/chrome-devtools-mcp",
       "github": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
       "starHistory": "https://www.star-history.com/ChromeDevTools/chrome-devtools-mcp",
-      "weeklyStars": 576,
+      "weeklyStars": 519,
       "weeklyPushes": 0,
-      "totalStars": 63955,
+      "totalStars": 63991,
       "description": "Chrome DevTools for coding agents",
       "intro": "Chrome DevTools for coding agents",
       "topics": [
@@ -74,7 +74,7 @@
       "dailyStars": null,
       "dailyScannedPages": 0,
       "dailySource": "github.com stargazers API",
-      "dailySince": "2026-12-19T05:29:16.459Z",
+      "dailySince": "2026-12-20T06:01:13.295Z",
       "dailyError": "403 Forbidden for https://api.github.com/repos/ChromeDevTools/chrome-devtools-mcp/stargazers?per_page=100&page=640: {\"message\":\"Resource not accessible by integration\",\"documentation_url\":\"https://docs.github.com/rest/activity/starring#list-stargazers\",\"status\":\"403\"}"
     },
     {
@@ -82,9 +82,9 @@
       "name": "microsoft/playwright-mcp",
       "github": "https://github.com/microsoft/playwright-mcp",
       "starHistory": "https://www.star-history.com/microsoft/playwright-mcp",
-      "weeklyStars": 325,
+      "weeklyStars": 313,
       "weeklyPushes": 0,
-      "totalStars": 41231,
+      "totalStars": 41264,
       "description": "Playwright MCP server",
       "intro": "Playwright MCP server",
       "topics": [
@@ -96,7 +96,7 @@
       "dailyStars": null,
       "dailyScannedPages": 0,
       "dailySource": "github.com stargazers API",
-      "dailySince": "2026-12-19T05:29:16.459Z",
+      "dailySince": "2026-12-20T06:01:13.295Z",
       "dailyError": "403 Forbidden for https://api.github.com/repos/microsoft/playwright-mcp/stargazers?per_page=100&page=413: {\"message\":\"Resource not accessible by integration\",\"documentation_url\":\"https://docs.github.com/rest/activity/starring#list-stargazers\",\"status\":\"403\"}"
     },
     {
@@ -104,9 +104,9 @@
       "name": "github/github-mcp-server",
       "github": "https://github.com/github/github-mcp-server",
       "starHistory": "https://www.star-history.com/github/github-mcp-server",
-      "weeklyStars": 202,
+      "weeklyStars": 204,
       "weeklyPushes": 0,
-      "totalStars": 35397,
+      "totalStars": 35426,
       "description": "GitHub's official MCP Server",
       "intro": "GitHub's official MCP Server",
       "topics": [
@@ -119,17 +119,17 @@
       "dailyStars": null,
       "dailyScannedPages": 0,
       "dailySource": "github.com stargazers API",
-      "dailySince": "2026-12-19T05:29:16.459Z",
-      "dailyError": "403 Forbidden for https://api.github.com/repos/github/github-mcp-server/stargazers?per_page=100&page=354: {\"message\":\"Resource not accessible by integration\",\"documentation_url\":\"https://docs.github.com/rest/activity/starring#list-stargazers\",\"status\":\"403\"}"
+      "dailySince": "2026-12-20T06:01:13.295Z",
+      "dailyError": "403 Forbidden for https://api.github.com/repos/github/github-mcp-server/stargazers?per_page=100&page=355: {\"message\":\"Resource not accessible by integration\",\"documentation_url\":\"https://docs.github.com/rest/activity/starring#list-stargazers\",\"status\":\"403\"}"
     },
     {
       "kind": "mcp",
       "name": "PrefectHQ/fastmcp",
       "github": "https://github.com/PrefectHQ/fastmcp",
       "starHistory": "https://www.star-history.com/PrefectHQ/fastmcp",
-      "weeklyStars": 119,
+      "weeklyStars": 113,
       "weeklyPushes": 4,
-      "totalStars": 29060,
+      "totalStars": 29067,
       "description": "🚀 The fast, Pythonic way to build MCP servers and clients.",
       "intro": "🚀 The fast, Pythonic way to build MCP servers and clients.",
       "topics": [
@@ -148,7 +148,7 @@
       "dailyStars": null,
       "dailyScannedPages": 0,
       "dailySource": "github.com stargazers API",
-      "dailySince": "2026-12-19T05:29:16.459Z",
+      "dailySince": "2026-12-20T06:01:13.295Z",
       "dailyError": "403 Forbidden for https://api.github.com/repos/PrefectHQ/fastmcp/stargazers?per_page=100&page=291: {\"message\":\"Resource not accessible by integration\",\"documentation_url\":\"https://docs.github.com/rest/activity/starring#list-stargazers\",\"status\":\"403\"}"
     },
     {
@@ -168,9 +168,9 @@
       "name": "czlonkowski/n8n-mcp",
       "github": "https://github.com/czlonkowski/n8n-mcp",
       "starHistory": "https://www.star-history.com/czlonkowski/n8n-mcp",
-      "weeklyStars": 68,
+      "weeklyStars": 74,
       "weeklyPushes": 0,
-      "totalStars": 23426,
+      "totalStars": 23434,
       "description": "MCP server that lets Claude, ChatGPT, Cursor and other AI assistants operate n8n: debug, edit, validate, test and build workflows on any n8n instance",
       "intro": "MCP server that lets Claude, ChatGPT, Cursor and other AI assistants operate n8n: debug, edit, validate, test and build workflows on any n8n instance",
       "topics": [
@@ -184,7 +184,7 @@
       "dailyStars": null,
       "dailyScannedPages": 0,
       "dailySource": "github.com stargazers API",
-      "dailySince": "2026-12-19T05:29:16.459Z",
+      "dailySince": "2026-12-20T06:01:13.295Z",
       "dailyError": "403 Forbidden for https://api.github.com/repos/czlonkowski/n8n-mcp/stargazers?per_page=100&page=235: {\"message\":\"Resource not accessible by integration\",\"documentation_url\":\"https://docs.github.com/rest/activity/starring#list-stargazers\",\"status\":\"403\"}"
     },
     {
@@ -194,7 +194,7 @@
       "starHistory": "https://www.star-history.com/microsoft/mcp-for-beginners",
       "weeklyStars": 65,
       "weeklyPushes": 0,
-      "totalStars": 17905,
+      "totalStars": 17913,
       "description": "This open-source curriculum introduces the fundamentals of Model Context Protocol (MCP) through real-world, cross-language examples in .NET, Java, TypeScript, JavaScript, Rust and Python. Designed for developers, it focuses on practical techniques for building modular, scalable, and secure AI workflows from session setup to service orchestration.",
       "intro": "This open-source curriculum introduces the fundamentals of Model Context Protocol (MCP) through real-world, cross-language examples in .NET, Java, TypeScript, JavaScript, Rust a...",
       "topics": [
@@ -218,7 +218,7 @@
       "dailyStars": null,
       "dailyScannedPages": 0,
       "dailySource": "github.com stargazers API",
-      "dailySince": "2026-12-19T05:29:16.459Z",
+      "dailySince": "2026-12-20T06:01:13.295Z",
       "dailyError": "403 Forbidden for https://api.github.com/repos/microsoft/mcp-for-beginners/stargazers?per_page=100&page=180: {\"message\":\"Resource not accessible by integration\",\"documentation_url\":\"https://docs.github.com/rest/activity/starring#list-stargazers\",\"status\":\"403\"}"
     },
     {
@@ -226,9 +226,9 @@
       "name": "googleapis/mcp-toolbox",
       "github": "https://github.com/googleapis/mcp-toolbox",
       "starHistory": "https://www.star-history.com/googleapis/mcp-toolbox",
-      "weeklyStars": 101,
+      "weeklyStars": 105,
       "weeklyPushes": 1,
-      "totalStars": 17303,
+      "totalStars": 17312,
       "description": "MCP Toolbox for Databases is an open source MCP server for databases.",
       "intro": "MCP Toolbox for Databases is an open source MCP server for databases.",
       "topics": [
@@ -258,7 +258,7 @@
       "dailyStars": null,
       "dailyScannedPages": 0,
       "dailySource": "github.com stargazers API",
-      "dailySince": "2026-12-19T05:29:16.459Z",
+      "dailySince": "2026-12-20T06:01:13.295Z",
       "dailyError": "403 Forbidden for https://api.github.com/repos/googleapis/mcp-toolbox/stargazers?per_page=100&page=174: {\"message\":\"Resource not accessible by integration\",\"documentation_url\":\"https://docs.github.com/rest/activity/starring#list-stargazers\",\"status\":\"403\"}"
     },
     {
@@ -266,9 +266,9 @@
       "name": "GLips/Figma-Context-MCP",
       "github": "https://github.com/GLips/Figma-Context-MCP",
       "starHistory": "https://www.star-history.com/GLips/Figma-Context-MCP",
-      "weeklyStars": 36,
+      "weeklyStars": 39,
       "weeklyPushes": 0,
-      "totalStars": 16460,
+      "totalStars": 16465,
       "description": "MCP server to provide Figma layout information to AI coding agents like Cursor",
       "intro": "MCP server to provide Figma layout information to AI coding agents like Cursor",
       "topics": [
@@ -283,7 +283,7 @@
       "dailyStars": null,
       "dailyScannedPages": 0,
       "dailySource": "github.com stargazers API",
-      "dailySince": "2026-12-19T05:29:16.459Z",
+      "dailySince": "2026-12-20T06:01:13.295Z",
       "dailyError": "403 Forbidden for https://api.github.com/repos/GLips/Figma-Context-MCP/stargazers?per_page=100&page=165: {\"message\":\"Resource not accessible by integration\",\"documentation_url\":\"https://docs.github.com/rest/activity/starring#list-stargazers\",\"status\":\"403\"}"
     },
     {
@@ -293,7 +293,7 @@
       "starHistory": "https://www.star-history.com/xpzouying/xiaohongshu-mcp",
       "weeklyStars": 133,
       "weeklyPushes": 0,
-      "totalStars": 17799,
+      "totalStars": 17816,
       "description": "MCP for xiaohongshu.com",
       "intro": "MCP for xiaohongshu.com",
       "topics": [
@@ -306,8 +306,8 @@
       "dailyStars": null,
       "dailyScannedPages": 0,
       "dailySource": "github.com stargazers API",
-      "dailySince": "2026-12-19T05:29:16.459Z",
-      "dailyError": "403 Forbidden for https://api.github.com/repos/xpzouying/xiaohongshu-mcp/stargazers?per_page=100&page=178: {\"message\":\"Resource not accessible by integration\",\"documentation_url\":\"https://docs.github.com/rest/activity/starring#list-stargazers\",\"status\":\"403\"}"
+      "dailySince": "2026-12-20T06:01:13.295Z",
+      "dailyError": "403 Forbidden for https://api.github.com/repos/xpzouying/xiaohongshu-mcp/stargazers?per_page=100&page=179: {\"message\":\"Resource not accessible by integration\",\"documentation_url\":\"https://docs.github.com/rest/activity/starring#list-stargazers\",\"status\":\"403\"}"
     },
     {
       "kind": "mcp",
@@ -316,7 +316,7 @@
       "starHistory": "https://www.star-history.com/tadata-org/fastapi_mcp",
       "weeklyStars": 4,
       "weeklyPushes": 0,
-      "totalStars": 12037,
+      "totalStars": 12035,
       "description": "Expose your FastAPI endpoints as Model Context Protocol (MCP) tools, with Auth!",
       "intro": "Expose your FastAPI endpoints as Model Context Protocol (MCP) tools, with Auth!",
       "topics": [
@@ -339,7 +339,7 @@
       "dailyStars": null,
       "dailyScannedPages": 0,
       "dailySource": "github.com stargazers API",
-      "dailySince": "2026-12-19T05:29:16.459Z",
+      "dailySince": "2026-12-20T06:01:13.295Z",
       "dailyError": "403 Forbidden for https://api.github.com/repos/tadata-org/fastapi_mcp/stargazers?per_page=100&page=121: {\"message\":\"Resource not accessible by integration\",\"documentation_url\":\"https://docs.github.com/rest/activity/starring#list-stargazers\",\"status\":\"403\"}"
     },
     {
@@ -347,9 +347,9 @@
       "name": "hangwin/mcp-chrome",
       "github": "https://github.com/hangwin/mcp-chrome",
       "starHistory": "https://www.star-history.com/hangwin/mcp-chrome",
-      "weeklyStars": 30,
+      "weeklyStars": 29,
       "weeklyPushes": 0,
-      "totalStars": 12602,
+      "totalStars": 12601,
       "description": "Chrome MCP Server is a Chrome extension-based Model Context Protocol (MCP) server that exposes your Chrome browser functionality to AI assistants like Claude, enabling complex browser automation, content analysis, and semantic search.",
       "intro": "Chrome MCP Server is a Chrome extension-based Model Context Protocol (MCP) server that exposes your Chrome browser functionality to AI assistants like Claude, enabling complex b...",
       "topics": [],
@@ -358,7 +358,7 @@
       "dailyStars": null,
       "dailyScannedPages": 0,
       "dailySource": "github.com stargazers API",
-      "dailySince": "2026-12-19T05:29:16.459Z",
+      "dailySince": "2026-12-20T06:01:13.295Z",
       "dailyError": "403 Forbidden for https://api.github.com/repos/hangwin/mcp-chrome/stargazers?per_page=100&page=127: {\"message\":\"Resource not accessible by integration\",\"documentation_url\":\"https://docs.github.com/rest/activity/starring#list-stargazers\",\"status\":\"403\"}"
     },
     {
@@ -368,7 +368,7 @@
       "starHistory": "https://www.star-history.com/BeehiveInnovations/pal-mcp-server",
       "weeklyStars": 24,
       "weeklyPushes": 0,
-      "totalStars": 11930,
+      "totalStars": 11928,
       "description": "The power of Claude Code / GeminiCLI / CodexCLI + [Gemini / OpenAI / OpenRouter / Azure / Grok / Ollama / Custom Model / All Of The Above] working as one.",
       "intro": "The power of Claude Code / GeminiCLI / CodexCLI + [Gemini / OpenAI / OpenRouter / Azure / Grok / Ollama / Custom Model / All Of The Above] working as one.",
       "topics": [],
@@ -377,7 +377,7 @@
       "dailyStars": null,
       "dailyScannedPages": 0,
       "dailySource": "github.com stargazers API",
-      "dailySince": "2026-12-19T05:29:16.459Z",
+      "dailySince": "2026-12-20T06:01:13.295Z",
       "dailyError": "403 Forbidden for https://api.github.com/repos/BeehiveInnovations/pal-mcp-server/stargazers?per_page=100&page=120: {\"message\":\"Resource not accessible by integration\",\"documentation_url\":\"https://docs.github.com/rest/activity/starring#list-stargazers\",\"status\":\"403\"}"
     },
     {
@@ -385,9 +385,9 @@
       "name": "mcp-use/mcp-use",
       "github": "https://github.com/mcp-use/mcp-use",
       "starHistory": "https://www.star-history.com/mcp-use/mcp-use",
-      "weeklyStars": 16,
+      "weeklyStars": 19,
       "weeklyPushes": 0,
-      "totalStars": 11080,
+      "totalStars": 11085,
       "description": "The fullstack MCP framework to develop MCP Apps for ChatGPT / Claude & MCP Servers for AI Agents.",
       "intro": "The fullstack MCP framework to develop MCP Apps for ChatGPT / Claude & MCP Servers for AI Agents.",
       "topics": [
@@ -417,7 +417,7 @@
       "dailyStars": null,
       "dailyScannedPages": 0,
       "dailySource": "github.com stargazers API",
-      "dailySince": "2026-12-19T05:29:16.459Z",
+      "dailySince": "2026-12-20T06:01:13.295Z",
       "dailyError": "403 Forbidden for https://api.github.com/repos/mcp-use/mcp-use/stargazers?per_page=100&page=111: {\"message\":\"Resource not accessible by integration\",\"documentation_url\":\"https://docs.github.com/rest/activity/starring#list-stargazers\",\"status\":\"403\"}"
     },
     {
@@ -425,9 +425,9 @@
       "name": "modelcontextprotocol/python-sdk",
       "github": "https://github.com/modelcontextprotocol/python-sdk",
       "starHistory": "https://www.star-history.com/modelcontextprotocol/python-sdk",
-      "weeklyStars": 74,
+      "weeklyStars": 77,
       "weeklyPushes": 0,
-      "totalStars": 25200,
+      "totalStars": 25204,
       "description": "The official Python SDK for Model Context Protocol servers and clients",
       "intro": "The official Python SDK for Model Context Protocol servers and clients",
       "topics": [
@@ -441,17 +441,17 @@
       "dailyStars": null,
       "dailyScannedPages": 0,
       "dailySource": "github.com stargazers API",
-      "dailySince": "2026-12-19T05:29:16.459Z",
-      "dailyError": "403 Forbidden for https://api.github.com/repos/modelcontextprotocol/python-sdk/stargazers?per_page=100&page=252: {\"message\":\"Resource not accessible by integration\",\"documentation_url\":\"https://docs.github.com/rest/activity/starring#list-stargazers\",\"status\":\"403\"}"
+      "dailySince": "2026-12-20T06:01:13.295Z",
+      "dailyError": "403 Forbidden for https://api.github.com/repos/modelcontextprotocol/python-sdk/stargazers?per_page=100&page=253: {\"message\":\"Resource not accessible by integration\",\"documentation_url\":\"https://docs.github.com/rest/activity/starring#list-stargazers\",\"status\":\"403\"}"
     },
     {
       "kind": "mcp",
       "name": "modelcontextprotocol/typescript-sdk",
       "github": "https://github.com/modelcontextprotocol/typescript-sdk",
       "starHistory": "https://www.star-history.com/modelcontextprotocol/typescript-sdk",
-      "weeklyStars": 47,
+      "weeklyStars": 49,
       "weeklyPushes": 0,
-      "totalStars": 13945,
+      "totalStars": 13952,
       "description": "The official TypeScript SDK for Model Context Protocol servers and clients",
       "intro": "The official TypeScript SDK for Model Context Protocol servers and clients",
       "topics": [
@@ -465,7 +465,7 @@
       "dailyStars": null,
       "dailyScannedPages": 0,
       "dailySource": "github.com stargazers API",
-      "dailySince": "2026-12-19T05:29:16.459Z",
+      "dailySince": "2026-12-20T06:01:13.295Z",
       "dailyError": "403 Forbidden for https://api.github.com/repos/modelcontextprotocol/typescript-sdk/stargazers?per_page=100&page=140: {\"message\":\"Resource not accessible by integration\",\"documentation_url\":\"https://docs.github.com/rest/activity/starring#list-stargazers\",\"status\":\"403\"}"
     },
     {
@@ -473,9 +473,9 @@
       "name": "modelcontextprotocol/inspector",
       "github": "https://github.com/modelcontextprotocol/inspector",
       "starHistory": "https://www.star-history.com/modelcontextprotocol/inspector",
-      "weeklyStars": 56,
+      "weeklyStars": 52,
       "weeklyPushes": 0,
-      "totalStars": 11523,
+      "totalStars": 11525,
       "description": "Deterministic testing tools for MCP servers",
       "intro": "Deterministic testing tools for MCP servers",
       "topics": [
@@ -491,7 +491,7 @@
       "dailyStars": null,
       "dailyScannedPages": 0,
       "dailySource": "github.com stargazers API",
-      "dailySince": "2026-12-19T05:29:16.459Z",
+      "dailySince": "2026-12-20T06:01:13.295Z",
       "dailyError": "403 Forbidden for https://api.github.com/repos/modelcontextprotocol/inspector/stargazers?per_page=100&page=116: {\"message\":\"Resource not accessible by integration\",\"documentation_url\":\"https://docs.github.com/rest/activity/starring#list-stargazers\",\"status\":\"403\"}"
     },
     {
@@ -499,9 +499,9 @@
       "name": "awslabs/mcp",
       "github": "https://github.com/awslabs/mcp",
       "starHistory": "https://www.star-history.com/awslabs/mcp",
-      "weeklyStars": 24,
+      "weeklyStars": 25,
       "weeklyPushes": 2,
-      "totalStars": 10040,
+      "totalStars": 10044,
       "description": "Open source MCP Servers for AWS",
       "intro": "Open source MCP Servers for AWS",
       "topics": [
@@ -520,7 +520,7 @@
       "dailyStars": null,
       "dailyScannedPages": 0,
       "dailySource": "github.com stargazers API",
-      "dailySince": "2026-12-19T05:29:16.459Z",
+      "dailySince": "2026-12-20T06:01:13.295Z",
       "dailyError": "403 Forbidden for https://api.github.com/repos/awslabs/mcp/stargazers?per_page=100&page=101: {\"message\":\"Resource not accessible by integration\",\"documentation_url\":\"https://docs.github.com/rest/activity/starring#list-stargazers\",\"status\":\"403\"}"
     },
     {
@@ -528,9 +528,9 @@
       "name": "LaurieWired/GhidraMCP",
       "github": "https://github.com/LaurieWired/GhidraMCP",
       "starHistory": "https://www.star-history.com/LaurieWired/GhidraMCP",
-      "weeklyStars": 118,
+      "weeklyStars": 112,
       "weeklyPushes": 0,
-      "totalStars": 12344,
+      "totalStars": 12356,
       "description": "MCP Server for Ghidra",
       "intro": "MCP Server for Ghidra",
       "topics": [],
@@ -539,7 +539,7 @@
       "dailyStars": null,
       "dailyScannedPages": 0,
       "dailySource": "github.com stargazers API",
-      "dailySince": "2026-12-19T05:29:16.459Z",
+      "dailySince": "2026-12-20T06:01:13.295Z",
       "dailyError": "403 Forbidden for https://api.github.com/repos/LaurieWired/GhidraMCP/stargazers?per_page=100&page=124: {\"message\":\"Resource not accessible by integration\",\"documentation_url\":\"https://docs.github.com/rest/activity/starring#list-stargazers\",\"status\":\"403\"}"
     },
     {
@@ -547,9 +547,9 @@
       "name": "mrexodia/ida-pro-mcp",
       "github": "https://github.com/mrexodia/ida-pro-mcp",
       "starHistory": "https://www.star-history.com/mrexodia/ida-pro-mcp",
-      "weeklyStars": 78,
+      "weeklyStars": 83,
       "weeklyPushes": 0,
-      "totalStars": 13809,
+      "totalStars": 13822,
       "description": "AI-powered reverse engineering assistant that bridges IDA Pro with language models through MCP.",
       "intro": "AI-powered reverse engineering assistant that bridges IDA Pro with language models through MCP.",
       "topics": [
@@ -568,7 +568,7 @@
       "dailyStars": null,
       "dailyScannedPages": 0,
       "dailySource": "github.com stargazers API",
-      "dailySince": "2026-12-19T05:29:16.459Z",
+      "dailySince": "2026-12-20T06:01:13.295Z",
       "dailyError": "403 Forbidden for https://api.github.com/repos/mrexodia/ida-pro-mcp/stargazers?per_page=100&page=139: {\"message\":\"Resource not accessible by integration\",\"documentation_url\":\"https://docs.github.com/rest/activity/starring#list-stargazers\",\"status\":\"403\"}"
     },
     {
@@ -576,7 +576,7 @@
       "name": "mark3labs/mcp-go",
       "github": "https://github.com/mark3labs/mcp-go",
       "starHistory": "https://www.star-history.com/mark3labs/mcp-go",
-      "weeklyStars": 8,
+      "weeklyStars": 9,
       "weeklyPushes": 0,
       "totalStars": 9296,
       "description": "A Go implementation of the Model Context Protocol (MCP), enabling seamless integration between LLM applications and external data sources and tools.",
@@ -587,7 +587,7 @@
       "dailyStars": null,
       "dailyScannedPages": 0,
       "dailySource": "github.com stargazers API",
-      "dailySince": "2026-12-19T05:29:16.459Z",
+      "dailySince": "2026-12-20T06:01:13.295Z",
       "dailyError": "403 Forbidden for https://api.github.com/repos/mark3labs/mcp-go/stargazers?per_page=100&page=93: {\"message\":\"Resource not accessible by integration\",\"documentation_url\":\"https://docs.github.com/rest/activity/starring#list-stargazers\",\"status\":\"403\"}"
     },
     {
@@ -595,9 +595,9 @@
       "name": "lastmile-ai/mcp-agent",
       "github": "https://github.com/lastmile-ai/mcp-agent",
       "starHistory": "https://www.star-history.com/lastmile-ai/mcp-agent",
-      "weeklyStars": 5,
+      "weeklyStars": 4,
       "weeklyPushes": 0,
-      "totalStars": 8608,
+      "totalStars": 8607,
       "description": "Build effective agents using Model Context Protocol and simple workflow patterns",
       "intro": "Build effective agents using Model Context Protocol and simple workflow patterns",
       "topics": [
@@ -615,7 +615,7 @@
       "dailyStars": null,
       "dailyScannedPages": 0,
       "dailySource": "github.com stargazers API",
-      "dailySince": "2026-12-19T05:29:16.459Z",
+      "dailySince": "2026-12-20T06:01:13.295Z",
       "dailyError": "403 Forbidden for https://api.github.com/repos/lastmile-ai/mcp-agent/stargazers?per_page=100&page=87: {\"message\":\"Resource not accessible by integration\",\"documentation_url\":\"https://docs.github.com/rest/activity/starring#list-stargazers\",\"status\":\"403\"}"
     },
     {
@@ -623,9 +623,9 @@
       "name": "modelcontextprotocol/registry",
       "github": "https://github.com/modelcontextprotocol/registry",
       "starHistory": "https://www.star-history.com/modelcontextprotocol/registry",
-      "weeklyStars": 29,
+      "weeklyStars": 30,
       "weeklyPushes": 0,
-      "totalStars": 7584,
+      "totalStars": 7587,
       "description": "A community driven registry service for Model Context Protocol (MCP) servers.",
       "intro": "A community driven registry service for Model Context Protocol (MCP) servers.",
       "topics": [
@@ -637,7 +637,7 @@
       "dailyStars": null,
       "dailyScannedPages": 0,
       "dailySource": "github.com stargazers API",
-      "dailySince": "2026-12-19T05:29:16.459Z",
+      "dailySince": "2026-12-20T06:01:13.295Z",
       "dailyError": "403 Forbidden for https://api.github.com/repos/modelcontextprotocol/registry/stargazers?per_page=100&page=76: {\"message\":\"Resource not accessible by integration\",\"documentation_url\":\"https://docs.github.com/rest/activity/starring#list-stargazers\",\"status\":\"403\"}"
     },
     {
@@ -645,9 +645,9 @@
       "name": "0x4m4/hexstrike-ai",
       "github": "https://github.com/0x4m4/hexstrike-ai",
       "starHistory": "https://www.star-history.com/0x4m4/hexstrike-ai",
-      "weeklyStars": 968,
+      "weeklyStars": 1489,
       "weeklyPushes": 0,
-      "totalStars": 15501,
+      "totalStars": 16085,
       "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
       "intro": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerabil...",
       "topics": [
@@ -677,8 +677,8 @@
       "dailyStars": null,
       "dailyScannedPages": 0,
       "dailySource": "github.com stargazers API",
-      "dailySince": "2026-12-19T05:29:16.459Z",
-      "dailyError": "403 Forbidden for https://api.github.com/repos/0x4m4/hexstrike-ai/stargazers?per_page=100&page=156: {\"message\":\"Resource not accessible by integration\",\"documentation_url\":\"https://docs.github.com/rest/activity/starring#list-stargazers\",\"status\":\"403\"}"
+      "dailySince": "2026-12-20T06:01:13.295Z",
+      "dailyError": "403 Forbidden for https://api.github.com/repos/0x4m4/hexstrike-ai/stargazers?per_page=100&page=161: {\"message\":\"Resource not accessible by integration\",\"documentation_url\":\"https://docs.github.com/rest/activity/starring#list-stargazers\",\"status\":\"403\"}"
     },
     {
       "kind": "mcp",
@@ -697,9 +697,9 @@
       "name": "idosal/git-mcp",
       "github": "https://github.com/idosal/git-mcp",
       "starHistory": "https://www.star-history.com/idosal/git-mcp",
-      "weeklyStars": 23,
+      "weeklyStars": 20,
       "weeklyPushes": 0,
-      "totalStars": 8573,
+      "totalStars": 8574,
       "description": "Put an end to code hallucinations! GitMCP is a free, open-source, remote MCP server for any GitHub project",
       "intro": "Put an end to code hallucinations! GitMCP is a free, open-source, remote MCP server for any GitHub project",
       "topics": [
@@ -718,7 +718,7 @@
       "dailyStars": null,
       "dailyScannedPages": 0,
       "dailySource": "github.com stargazers API",
-      "dailySince": "2026-12-19T05:29:16.459Z",
+      "dailySince": "2026-12-20T06:01:13.295Z",
       "dailyError": "403 Forbidden for https://api.github.com/repos/idosal/git-mcp/stargazers?per_page=100&page=86: {\"message\":\"Resource not accessible by integration\",\"documentation_url\":\"https://docs.github.com/rest/activity/starring#list-stargazers\",\"status\":\"403\"}"
     },
     {
@@ -737,7 +737,7 @@
       "dailyStars": null,
       "dailyScannedPages": 0,
       "dailySource": "github.com stargazers API",
-      "dailySince": "2026-12-19T05:29:16.459Z",
+      "dailySince": "2026-12-20T06:01:13.295Z",
       "dailyError": "403 Forbidden for https://api.github.com/repos/executeautomation/mcp-playwright/stargazers?per_page=100&page=57: {\"message\":\"Resource not accessible by integration\",\"documentation_url\":\"https://docs.github.com/rest/activity/starring#list-stargazers\",\"status\":\"403\"}"
     },
     {
@@ -745,9 +745,9 @@
       "name": "mobile-next/mobile-mcp",
       "github": "https://github.com/mobile-next/mobile-mcp",
       "starHistory": "https://www.star-history.com/mobile-next/mobile-mcp",
-      "weeklyStars": 169,
+      "weeklyStars": 161,
       "weeklyPushes": 0,
-      "totalStars": 11462,
+      "totalStars": 11473,
       "description": "Mobile MCP: let AI agents drive your iOS and Android apps. MCP server for simulators, emulators and real devices. Works with Claude Code, Codex, Cursor and any MCP client.",
       "intro": "Mobile MCP: let AI agents drive your iOS and Android apps. MCP server for simulators, emulators and real devices. Works with Claude Code, Codex, Cursor and any MCP client.",
       "topics": [
@@ -775,7 +775,7 @@
       "dailyStars": null,
       "dailyScannedPages": 0,
       "dailySource": "github.com stargazers API",
-      "dailySince": "2026-12-19T05:29:16.459Z",
+      "dailySince": "2026-12-20T06:01:13.295Z",
       "dailyError": "403 Forbidden for https://api.github.com/repos/mobile-next/mobile-mcp/stargazers?per_page=100&page=115: {\"message\":\"Resource not accessible by integration\",\"documentation_url\":\"https://docs.github.com/rest/activity/starring#list-stargazers\",\"status\":\"403\"}"
     },
     {
@@ -843,9 +843,9 @@
       "name": "affaan-m/ECC",
       "github": "https://github.com/affaan-m/ECC",
       "starHistory": "https://www.star-history.com/affaan-m/ECC",
-      "weeklyStars": 3611,
+      "weeklyStars": 3574,
       "weeklyPushes": 0,
-      "totalStars": 324939,
+      "totalStars": 325528,
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
       "intro": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
       "topics": [
@@ -863,17 +863,17 @@
       "dailyStars": null,
       "dailyScannedPages": 0,
       "dailySource": "github.com stargazers API",
-      "dailySince": "2026-12-19T05:29:16.459Z",
-      "dailyError": "403 Forbidden for https://api.github.com/repos/affaan-m/ECC/stargazers?per_page=100&page=3250: {\"message\":\"Resource not accessible by integration\",\"documentation_url\":\"https://docs.github.com/rest/activity/starring#list-stargazers\",\"status\":\"403\"}"
+      "dailySince": "2026-12-20T06:01:13.295Z",
+      "dailyError": "403 Forbidden for https://api.github.com/repos/affaan-m/ECC/stargazers?per_page=100&page=3256: {\"message\":\"Resource not accessible by integration\",\"documentation_url\":\"https://docs.github.com/rest/activity/starring#list-stargazers\",\"status\":\"403\"}"
     },
     {
       "kind": "skill",
       "name": "nextlevelbuilder/ui-ux-pro-max-skill",
       "github": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
       "starHistory": "https://www.star-history.com/nextlevelbuilder/ui-ux-pro-max-skill",
-      "weeklyStars": 2849,
+      "weeklyStars": 2867,
       "weeklyPushes": 0,
-      "totalStars": 165572,
+      "totalStars": 165924,
       "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "intro": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "topics": [
@@ -902,17 +902,17 @@
       "dailyStars": null,
       "dailyScannedPages": 0,
       "dailySource": "github.com stargazers API",
-      "dailySince": "2026-12-19T05:29:16.459Z",
-      "dailyError": "403 Forbidden for https://api.github.com/repos/nextlevelbuilder/ui-ux-pro-max-skill/stargazers?per_page=100&page=1656: {\"message\":\"Resource not accessible by integration\",\"documentation_url\":\"https://docs.github.com/rest/activity/starring#list-stargazers\",\"status\":\"403\"}"
+      "dailySince": "2026-12-20T06:01:13.295Z",
+      "dailyError": "403 Forbidden for https://api.github.com/repos/nextlevelbuilder/ui-ux-pro-max-skill/stargazers?per_page=100&page=1660: {\"message\":\"Resource not accessible by integration\",\"documentation_url\":\"https://docs.github.com/rest/activity/starring#list-stargazers\",\"status\":\"403\"}"
     },
     {
       "kind": "skill",
       "name": "ComposioHQ/awesome-claude-skills",
       "github": "https://github.com/ComposioHQ/awesome-claude-skills",
       "starHistory": "https://www.star-history.com/ComposioHQ/awesome-claude-skills",
-      "weeklyStars": 430,
+      "weeklyStars": 431,
       "weeklyPushes": 0,
-      "totalStars": 81901,
+      "totalStars": 81958,
       "description": "A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows",
       "intro": "A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows",
       "topics": [
@@ -939,7 +939,7 @@
       "dailyStars": null,
       "dailyScannedPages": 0,
       "dailySource": "github.com stargazers API",
-      "dailySince": "2026-12-19T05:29:16.459Z",
+      "dailySince": "2026-12-20T06:01:13.295Z",
       "dailyError": "403 Forbidden for https://api.github.com/repos/ComposioHQ/awesome-claude-skills/stargazers?per_page=100&page=820: {\"message\":\"Resource not accessible by integration\",\"documentation_url\":\"https://docs.github.com/rest/activity/starring#list-stargazers\",\"status\":\"403\"}"
     },
     {
@@ -947,9 +947,9 @@
       "name": "JuliusBrussee/caveman",
       "github": "https://github.com/JuliusBrussee/caveman",
       "starHistory": "https://www.star-history.com/JuliusBrussee/caveman",
-      "weeklyStars": 1432,
+      "weeklyStars": 1425,
       "weeklyPushes": 0,
-      "totalStars": 127590,
+      "totalStars": 127782,
       "description": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
       "intro": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
       "topics": [
@@ -969,8 +969,8 @@
       "dailyStars": null,
       "dailyScannedPages": 0,
       "dailySource": "github.com stargazers API",
-      "dailySince": "2026-12-19T05:29:16.459Z",
-      "dailyError": "403 Forbidden for https://api.github.com/repos/JuliusBrussee/caveman/stargazers?per_page=100&page=1276: {\"message\":\"Resource not accessible by integration\",\"documentation_url\":\"https://docs.github.com/rest/activity/starring#list-stargazers\",\"status\":\"403\"}"
+      "dailySince": "2026-12-20T06:01:13.295Z",
+      "dailyError": "403 Forbidden for https://api.github.com/repos/JuliusBrussee/caveman/stargazers?per_page=100&page=1278: {\"message\":\"Resource not accessible by integration\",\"documentation_url\":\"https://docs.github.com/rest/activity/starring#list-stargazers\",\"status\":\"403\"}"
     },
     {
       "kind": "skill",
@@ -991,7 +991,7 @@
       "starHistory": "https://www.star-history.com/VoltAgent/awesome-openclaw-skills",
       "weeklyStars": 154,
       "weeklyPushes": 0,
-      "totalStars": 54336,
+      "totalStars": 54350,
       "description": "The awesome collection of OpenClaw skills. 5,400+ skills filtered and categorized from the official OpenClaw Skills Registry.🦞",
       "intro": "The awesome collection of OpenClaw skills. 5,400+ skills filtered and categorized from the official OpenClaw Skills Registry.🦞",
       "topics": [
@@ -1013,7 +1013,7 @@
       "dailyStars": null,
       "dailyScannedPages": 0,
       "dailySource": "github.com stargazers API",
-      "dailySince": "2026-12-19T05:29:16.459Z",
+      "dailySince": "2026-12-20T06:01:13.295Z",
       "dailyError": "403 Forbidden for https://api.github.com/repos/VoltAgent/awesome-openclaw-skills/stargazers?per_page=100&page=544: {\"message\":\"Resource not accessible by integration\",\"documentation_url\":\"https://docs.github.com/rest/activity/starring#list-stargazers\",\"status\":\"403\"}"
     },
     {
@@ -1033,9 +1033,9 @@
       "name": "addyosmani/agent-skills",
       "github": "https://github.com/addyosmani/agent-skills",
       "starHistory": "https://www.star-history.com/addyosmani/agent-skills",
-      "weeklyStars": 1513,
+      "weeklyStars": 1508,
       "weeklyPushes": 0,
-      "totalStars": 125728,
+      "totalStars": 125873,
       "description": "Production-grade engineering skills for AI coding agents.",
       "intro": "Production-grade engineering skills for AI coding agents.",
       "topics": [
@@ -1051,17 +1051,17 @@
       "dailyStars": null,
       "dailyScannedPages": 0,
       "dailySource": "github.com stargazers API",
-      "dailySince": "2026-12-19T05:29:16.459Z",
-      "dailyError": "403 Forbidden for https://api.github.com/repos/addyosmani/agent-skills/stargazers?per_page=100&page=1258: {\"message\":\"Resource not accessible by integration\",\"documentation_url\":\"https://docs.github.com/rest/activity/starring#list-stargazers\",\"status\":\"403\"}"
+      "dailySince": "2026-12-20T06:01:13.295Z",
+      "dailyError": "403 Forbidden for https://api.github.com/repos/addyosmani/agent-skills/stargazers?per_page=100&page=1259: {\"message\":\"Resource not accessible by integration\",\"documentation_url\":\"https://docs.github.com/rest/activity/starring#list-stargazers\",\"status\":\"403\"}"
     },
     {
       "kind": "skill",
       "name": "vercel-labs/skills",
       "github": "https://github.com/vercel-labs/skills",
       "starHistory": "https://www.star-history.com/vercel-labs/skills",
-      "weeklyStars": 955,
+      "weeklyStars": 926,
       "weeklyPushes": 0,
-      "totalStars": 44258,
+      "totalStars": 44390,
       "description": "The open agent skills tool - npx skills",
       "intro": "The open agent skills tool - npx skills",
       "topics": [],
@@ -1070,17 +1070,17 @@
       "dailyStars": null,
       "dailyScannedPages": 0,
       "dailySource": "github.com stargazers API",
-      "dailySince": "2026-12-19T05:29:16.459Z",
-      "dailyError": "403 Forbidden for https://api.github.com/repos/vercel-labs/skills/stargazers?per_page=100&page=443: {\"message\":\"Resource not accessible by integration\",\"documentation_url\":\"https://docs.github.com/rest/activity/starring#list-stargazers\",\"status\":\"403\"}"
+      "dailySince": "2026-12-20T06:01:13.295Z",
+      "dailyError": "403 Forbidden for https://api.github.com/repos/vercel-labs/skills/stargazers?per_page=100&page=444: {\"message\":\"Resource not accessible by integration\",\"documentation_url\":\"https://docs.github.com/rest/activity/starring#list-stargazers\",\"status\":\"403\"}"
     },
     {
       "kind": "skill",
       "name": "mvanhorn/last30days-skill",
       "github": "https://github.com/mvanhorn/last30days-skill",
       "starHistory": "https://www.star-history.com/mvanhorn/last30days-skill",
-      "weeklyStars": 2173,
+      "weeklyStars": 2094,
       "weeklyPushes": 0,
-      "totalStars": 85811,
+      "totalStars": 86060,
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "intro": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "topics": [
@@ -1110,17 +1110,17 @@
       "dailyStars": null,
       "dailyScannedPages": 0,
       "dailySource": "github.com stargazers API",
-      "dailySince": "2026-12-19T05:29:16.459Z",
-      "dailyError": "403 Forbidden for https://api.github.com/repos/mvanhorn/last30days-skill/stargazers?per_page=100&page=859: {\"message\":\"Resource not accessible by integration\",\"documentation_url\":\"https://docs.github.com/rest/activity/starring#list-stargazers\",\"status\":\"403\"}"
+      "dailySince": "2026-12-20T06:01:13.295Z",
+      "dailyError": "403 Forbidden for https://api.github.com/repos/mvanhorn/last30days-skill/stargazers?per_page=100&page=861: {\"message\":\"Resource not accessible by integration\",\"documentation_url\":\"https://docs.github.com/rest/activity/starring#list-stargazers\",\"status\":\"403\"}"
     },
     {
       "kind": "skill",
       "name": "Imbad0202/academic-research-skills",
       "github": "https://github.com/Imbad0202/academic-research-skills",
       "starHistory": "https://www.star-history.com/Imbad0202/academic-research-skills",
-      "weeklyStars": 694,
+      "weeklyStars": 720,
       "weeklyPushes": 0,
-      "totalStars": 61195,
+      "totalStars": 61277,
       "description": "Academic Research Skills for Claude Code: research → write → review → revise → finalize",
       "intro": "Academic Research Skills for Claude Code: research → write → review → revise → finalize",
       "topics": [
@@ -1138,17 +1138,17 @@
       "dailyStars": null,
       "dailyScannedPages": 0,
       "dailySource": "github.com stargazers API",
-      "dailySince": "2026-12-19T05:29:16.459Z",
-      "dailyError": "403 Forbidden for https://api.github.com/repos/Imbad0202/academic-research-skills/stargazers?per_page=100&page=612: {\"message\":\"Resource not accessible by integration\",\"documentation_url\":\"https://docs.github.com/rest/activity/starring#list-stargazers\",\"status\":\"403\"}"
+      "dailySince": "2026-12-20T06:01:13.295Z",
+      "dailyError": "403 Forbidden for https://api.github.com/repos/Imbad0202/academic-research-skills/stargazers?per_page=100&page=613: {\"message\":\"Resource not accessible by integration\",\"documentation_url\":\"https://docs.github.com/rest/activity/starring#list-stargazers\",\"status\":\"403\"}"
     },
     {
       "kind": "skill",
       "name": "OthmanAdi/planning-with-files",
       "github": "https://github.com/OthmanAdi/planning-with-files",
       "starHistory": "https://www.star-history.com/OthmanAdi/planning-with-files",
-      "weeklyStars": 170,
+      "weeklyStars": 166,
       "weeklyPushes": 0,
-      "totalStars": 28678,
+      "totalStars": 28692,
       "description": "Planning with Files (PWF) is a Markdown planning skill for AI coding agents. Resume work after a context reset, keep parallel tasks separate and record what was tested. Works with Claude Code, Codex, Cursor, OpenCode, GitHub Copilot, Hermes Agent and Pi.",
       "intro": "Planning with Files (PWF) is a Markdown planning skill for AI coding agents. Resume work after a context reset, keep parallel tasks separate and record what was tested. Works wi...",
       "topics": [
@@ -1178,7 +1178,7 @@
       "dailyStars": null,
       "dailyScannedPages": 0,
       "dailySource": "github.com stargazers API",
-      "dailySince": "2026-12-19T05:29:16.459Z",
+      "dailySince": "2026-12-20T06:01:13.295Z",
       "dailyError": "403 Forbidden for https://api.github.com/repos/OthmanAdi/planning-with-files/stargazers?per_page=100&page=287: {\"message\":\"Resource not accessible by integration\",\"documentation_url\":\"https://docs.github.com/rest/activity/starring#list-stargazers\",\"status\":\"403\"}"
     },
     {
@@ -1186,9 +1186,9 @@
       "name": "blader/humanizer",
       "github": "https://github.com/blader/humanizer",
       "starHistory": "https://www.star-history.com/blader/humanizer",
-      "weeklyStars": 2666,
+      "weeklyStars": 2667,
       "weeklyPushes": 0,
-      "totalStars": 82402,
+      "totalStars": 82737,
       "description": "Agent skill that removes signs of AI-generated writing from text",
       "intro": "Agent skill that removes signs of AI-generated writing from text",
       "topics": [
@@ -1211,8 +1211,8 @@
       "dailyStars": null,
       "dailyScannedPages": 0,
       "dailySource": "github.com stargazers API",
-      "dailySince": "2026-12-19T05:29:16.459Z",
-      "dailyError": "403 Forbidden for https://api.github.com/repos/blader/humanizer/stargazers?per_page=100&page=825: {\"message\":\"Resource not accessible by integration\",\"documentation_url\":\"https://docs.github.com/rest/activity/starring#list-stargazers\",\"status\":\"403\"}"
+      "dailySince": "2026-12-20T06:01:13.295Z",
+      "dailyError": "403 Forbidden for https://api.github.com/repos/blader/humanizer/stargazers?per_page=100&page=828: {\"message\":\"Resource not accessible by integration\",\"documentation_url\":\"https://docs.github.com/rest/activity/starring#list-stargazers\",\"status\":\"403\"}"
     },
     {
       "kind": "skill",
@@ -1243,9 +1243,9 @@
       "name": "tanweai/pua",
       "github": "https://github.com/tanweai/pua",
       "starHistory": "https://www.star-history.com/tanweai/pua",
-      "weeklyStars": 48,
+      "weeklyStars": 44,
       "weeklyPushes": 0,
-      "totalStars": 20015,
+      "totalStars": 20017,
       "description": "你是一个曾经被寄予厚望的 P8 级工程师。Anthropic 当初给你定级的时候，对你的期望是很高的。  一个agent使用的高能动性的skill。  Your AI has been placed on a PIP. 30 days to show improvement. | Lead: Minwei Wang (https://www.minwei.wang · ORCID: 0009-0002-7976-4689 · DOI: 10.5281/zenodo.24156132)",
       "intro": "你是一个曾经被寄予厚望的 P8 级工程师。Anthropic 当初给你定级的时候，对你的期望是很高的。 一个agent使用的高能动性的skill。 Your AI has been placed on a PIP. 30 days to show improvement. | Lead: Minwei Wang (https://www.minwei....",
       "topics": [
@@ -1259,7 +1259,7 @@
       "dailyStars": null,
       "dailyScannedPages": 0,
       "dailySource": "github.com stargazers API",
-      "dailySince": "2026-12-19T05:29:16.459Z",
+      "dailySince": "2026-12-20T06:01:13.295Z",
       "dailyError": "403 Forbidden for https://api.github.com/repos/tanweai/pua/stargazers?per_page=100&page=201: {\"message\":\"Resource not accessible by integration\",\"documentation_url\":\"https://docs.github.com/rest/activity/starring#list-stargazers\",\"status\":\"403\"}"
     },
     {
@@ -1267,9 +1267,9 @@
       "name": "alirezarezvani/claude-skills",
       "github": "https://github.com/alirezarezvani/claude-skills",
       "starHistory": "https://www.star-history.com/alirezarezvani/claude-skills",
-      "weeklyStars": 270,
+      "weeklyStars": 258,
       "weeklyPushes": 0,
-      "totalStars": 31433,
+      "totalStars": 31459,
       "description": "410 Claude Code skills & agent skills & plugins (120+ Agents, custom commands, 410+ skills, customizable references, scripts)for Claude Code, Codex, Gemini CLI, Cursor, and 8 more coding agents — engineering, marketing, product, compliance, C-level advisory, research, business operations, commercial & finance, and your daily productivity skills.",
       "intro": "410 Claude Code skills & agent skills & plugins (120+ Agents, custom commands, 410+ skills, customizable references, scripts)for Claude Code, Codex, Gemini CLI, Cursor, and 8 mo...",
       "topics": [
@@ -1299,7 +1299,7 @@
       "dailyStars": null,
       "dailyScannedPages": 0,
       "dailySource": "github.com stargazers API",
-      "dailySince": "2026-12-19T05:29:16.459Z",
+      "dailySince": "2026-12-20T06:01:13.295Z",
       "dailyError": "403 Forbidden for https://api.github.com/repos/alirezarezvani/claude-skills/stargazers?per_page=100&page=315: {\"message\":\"Resource not accessible by integration\",\"documentation_url\":\"https://docs.github.com/rest/activity/starring#list-stargazers\",\"status\":\"403\"}"
     },
     {
@@ -1331,9 +1331,9 @@
       "name": "phuryn/pm-skills",
       "github": "https://github.com/phuryn/pm-skills",
       "starHistory": "https://www.star-history.com/phuryn/pm-skills",
-      "weeklyStars": 159,
+      "weeklyStars": 148,
       "weeklyPushes": 0,
-      "totalStars": 28850,
+      "totalStars": 28865,
       "description": "PM Skills Marketplace: 100+ agentic skills, commands, and plugins — from discovery to strategy, execution, launch, and growth.",
       "intro": "PM Skills Marketplace: 100+ agentic skills, commands, and plugins — from discovery to strategy, execution, launch, and growth.",
       "topics": [
@@ -1350,7 +1350,7 @@
       "dailyStars": null,
       "dailyScannedPages": 0,
       "dailySource": "github.com stargazers API",
-      "dailySince": "2026-12-19T05:29:16.459Z",
+      "dailySince": "2026-12-20T06:01:13.295Z",
       "dailyError": "403 Forbidden for https://api.github.com/repos/phuryn/pm-skills/stargazers?per_page=100&page=289: {\"message\":\"Resource not accessible by integration\",\"documentation_url\":\"https://docs.github.com/rest/activity/starring#list-stargazers\",\"status\":\"403\"}"
     },
     {
@@ -1358,9 +1358,9 @@
       "name": "wanshuiyin/Auto-claude-code-research-in-sleep",
       "github": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
       "starHistory": "https://www.star-history.com/wanshuiyin/Auto-claude-code-research-in-sleep",
-      "weeklyStars": 307,
+      "weeklyStars": 308,
       "weeklyPushes": 0,
-      "totalStars": 21068,
+      "totalStars": 21090,
       "description": "ARIS ⚔️ (Auto-Research-In-Sleep) — Lightweight Markdown-only skills for autonomous ML research: cross-model review loops, idea discovery, and experiment automation. No framework, no lock-in — works with Claude Code, Codex, OpenClaw, or any LLM agent.",
       "intro": "ARIS ⚔️ (Auto-Research-In-Sleep) — Lightweight Markdown-only skills for autonomous ML research: cross-model review loops, idea discovery, and experiment automation. No framework...",
       "topics": [
@@ -1390,7 +1390,7 @@
       "dailyStars": null,
       "dailyScannedPages": 0,
       "dailySource": "github.com stargazers API",
-      "dailySince": "2026-12-19T05:29:16.459Z",
+      "dailySince": "2026-12-20T06:01:13.295Z",
       "dailyError": "403 Forbidden for https://api.github.com/repos/wanshuiyin/Auto-claude-code-research-in-sleep/stargazers?per_page=100&page=211: {\"message\":\"Resource not accessible by integration\",\"documentation_url\":\"https://docs.github.com/rest/activity/starring#list-stargazers\",\"status\":\"403\"}"
     },
     {
@@ -1410,9 +1410,9 @@
       "name": "Leonxlnx/taste-skill",
       "github": "https://github.com/Leonxlnx/taste-skill",
       "starHistory": "https://www.star-history.com/Leonxlnx/taste-skill",
-      "weeklyStars": 2785,
+      "weeklyStars": 2779,
       "weeklyPushes": 1,
-      "totalStars": 131246,
+      "totalStars": 131558,
       "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
       "intro": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
       "topics": [
@@ -1433,17 +1433,17 @@
       "dailyStars": null,
       "dailyScannedPages": 0,
       "dailySource": "github.com stargazers API",
-      "dailySince": "2026-12-19T05:29:16.459Z",
-      "dailyError": "403 Forbidden for https://api.github.com/repos/Leonxlnx/taste-skill/stargazers?per_page=100&page=1313: {\"message\":\"Resource not accessible by integration\",\"documentation_url\":\"https://docs.github.com/rest/activity/starring#list-stargazers\",\"status\":\"403\"}"
+      "dailySince": "2026-12-20T06:01:13.295Z",
+      "dailyError": "403 Forbidden for https://api.github.com/repos/Leonxlnx/taste-skill/stargazers?per_page=100&page=1316: {\"message\":\"Resource not accessible by integration\",\"documentation_url\":\"https://docs.github.com/rest/activity/starring#list-stargazers\",\"status\":\"403\"}"
     },
     {
       "kind": "skill",
       "name": "anthropics/claude-plugins-official",
       "github": "https://github.com/anthropics/claude-plugins-official",
       "starHistory": "https://www.star-history.com/anthropics/claude-plugins-official",
-      "weeklyStars": 558,
+      "weeklyStars": 549,
       "weeklyPushes": 0,
-      "totalStars": 50218,
+      "totalStars": 50291,
       "description": "Official, Anthropic-managed directory of high quality Claude Code Plugins.",
       "intro": "Official, Anthropic-managed directory of high quality Claude Code Plugins.",
       "topics": [
@@ -1456,7 +1456,7 @@
       "dailyStars": null,
       "dailyScannedPages": 0,
       "dailySource": "github.com stargazers API",
-      "dailySince": "2026-12-19T05:29:16.459Z",
+      "dailySince": "2026-12-20T06:01:13.295Z",
       "dailyError": "403 Forbidden for https://api.github.com/repos/anthropics/claude-plugins-official/stargazers?per_page=100&page=503: {\"message\":\"Resource not accessible by integration\",\"documentation_url\":\"https://docs.github.com/rest/activity/starring#list-stargazers\",\"status\":\"403\"}"
     },
     {
@@ -1554,9 +1554,9 @@
         "name": "affaan-m/ECC",
         "github": "https://github.com/affaan-m/ECC",
         "starHistory": "https://www.star-history.com/affaan-m/ECC",
-        "weeklyStars": 3611,
+        "weeklyStars": 3574,
         "weeklyPushes": 0,
-        "totalStars": 324939,
+        "totalStars": 325528,
         "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
         "intro": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
         "topics": [
@@ -1574,17 +1574,17 @@
         "dailyStars": null,
         "dailyScannedPages": 0,
         "dailySource": "github.com stargazers API",
-        "dailySince": "2026-12-19T05:29:16.459Z",
-        "dailyError": "403 Forbidden for https://api.github.com/repos/affaan-m/ECC/stargazers?per_page=100&page=3250: {\"message\":\"Resource not accessible by integration\",\"documentation_url\":\"https://docs.github.com/rest/activity/starring#list-stargazers\",\"status\":\"403\"}"
+        "dailySince": "2026-12-20T06:01:13.295Z",
+        "dailyError": "403 Forbidden for https://api.github.com/repos/affaan-m/ECC/stargazers?per_page=100&page=3256: {\"message\":\"Resource not accessible by integration\",\"documentation_url\":\"https://docs.github.com/rest/activity/starring#list-stargazers\",\"status\":\"403\"}"
       },
       {
         "kind": "skill",
         "name": "nextlevelbuilder/ui-ux-pro-max-skill",
         "github": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
         "starHistory": "https://www.star-history.com/nextlevelbuilder/ui-ux-pro-max-skill",
-        "weeklyStars": 2849,
+        "weeklyStars": 2867,
         "weeklyPushes": 0,
-        "totalStars": 165572,
+        "totalStars": 165924,
         "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
         "intro": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
         "topics": [
@@ -1613,17 +1613,17 @@
         "dailyStars": null,
         "dailyScannedPages": 0,
         "dailySource": "github.com stargazers API",
-        "dailySince": "2026-12-19T05:29:16.459Z",
-        "dailyError": "403 Forbidden for https://api.github.com/repos/nextlevelbuilder/ui-ux-pro-max-skill/stargazers?per_page=100&page=1656: {\"message\":\"Resource not accessible by integration\",\"documentation_url\":\"https://docs.github.com/rest/activity/starring#list-stargazers\",\"status\":\"403\"}"
+        "dailySince": "2026-12-20T06:01:13.295Z",
+        "dailyError": "403 Forbidden for https://api.github.com/repos/nextlevelbuilder/ui-ux-pro-max-skill/stargazers?per_page=100&page=1660: {\"message\":\"Resource not accessible by integration\",\"documentation_url\":\"https://docs.github.com/rest/activity/starring#list-stargazers\",\"status\":\"403\"}"
       },
       {
         "kind": "skill",
         "name": "Leonxlnx/taste-skill",
         "github": "https://github.com/Leonxlnx/taste-skill",
         "starHistory": "https://www.star-history.com/Leonxlnx/taste-skill",
-        "weeklyStars": 2785,
+        "weeklyStars": 2779,
         "weeklyPushes": 1,
-        "totalStars": 131246,
+        "totalStars": 131558,
         "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
         "intro": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
         "topics": [
@@ -1644,17 +1644,17 @@
         "dailyStars": null,
         "dailyScannedPages": 0,
         "dailySource": "github.com stargazers API",
-        "dailySince": "2026-12-19T05:29:16.459Z",
-        "dailyError": "403 Forbidden for https://api.github.com/repos/Leonxlnx/taste-skill/stargazers?per_page=100&page=1313: {\"message\":\"Resource not accessible by integration\",\"documentation_url\":\"https://docs.github.com/rest/activity/starring#list-stargazers\",\"status\":\"403\"}"
+        "dailySince": "2026-12-20T06:01:13.295Z",
+        "dailyError": "403 Forbidden for https://api.github.com/repos/Leonxlnx/taste-skill/stargazers?per_page=100&page=1316: {\"message\":\"Resource not accessible by integration\",\"documentation_url\":\"https://docs.github.com/rest/activity/starring#list-stargazers\",\"status\":\"403\"}"
       },
       {
         "kind": "skill",
         "name": "blader/humanizer",
         "github": "https://github.com/blader/humanizer",
         "starHistory": "https://www.star-history.com/blader/humanizer",
-        "weeklyStars": 2666,
+        "weeklyStars": 2667,
         "weeklyPushes": 0,
-        "totalStars": 82402,
+        "totalStars": 82737,
         "description": "Agent skill that removes signs of AI-generated writing from text",
         "intro": "Agent skill that removes signs of AI-generated writing from text",
         "topics": [
@@ -1677,17 +1677,17 @@
         "dailyStars": null,
         "dailyScannedPages": 0,
         "dailySource": "github.com stargazers API",
-        "dailySince": "2026-12-19T05:29:16.459Z",
-        "dailyError": "403 Forbidden for https://api.github.com/repos/blader/humanizer/stargazers?per_page=100&page=825: {\"message\":\"Resource not accessible by integration\",\"documentation_url\":\"https://docs.github.com/rest/activity/starring#list-stargazers\",\"status\":\"403\"}"
+        "dailySince": "2026-12-20T06:01:13.295Z",
+        "dailyError": "403 Forbidden for https://api.github.com/repos/blader/humanizer/stargazers?per_page=100&page=828: {\"message\":\"Resource not accessible by integration\",\"documentation_url\":\"https://docs.github.com/rest/activity/starring#list-stargazers\",\"status\":\"403\"}"
       },
       {
         "kind": "skill",
         "name": "mvanhorn/last30days-skill",
         "github": "https://github.com/mvanhorn/last30days-skill",
         "starHistory": "https://www.star-history.com/mvanhorn/last30days-skill",
-        "weeklyStars": 2173,
+        "weeklyStars": 2094,
         "weeklyPushes": 0,
-        "totalStars": 85811,
+        "totalStars": 86060,
         "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
         "intro": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
         "topics": [
@@ -1717,17 +1717,17 @@
         "dailyStars": null,
         "dailyScannedPages": 0,
         "dailySource": "github.com stargazers API",
-        "dailySince": "2026-12-19T05:29:16.459Z",
-        "dailyError": "403 Forbidden for https://api.github.com/repos/mvanhorn/last30days-skill/stargazers?per_page=100&page=859: {\"message\":\"Resource not accessible by integration\",\"documentation_url\":\"https://docs.github.com/rest/activity/starring#list-stargazers\",\"status\":\"403\"}"
+        "dailySince": "2026-12-20T06:01:13.295Z",
+        "dailyError": "403 Forbidden for https://api.github.com/repos/mvanhorn/last30days-skill/stargazers?per_page=100&page=861: {\"message\":\"Resource not accessible by integration\",\"documentation_url\":\"https://docs.github.com/rest/activity/starring#list-stargazers\",\"status\":\"403\"}"
       },
       {
         "kind": "skill",
         "name": "addyosmani/agent-skills",
         "github": "https://github.com/addyosmani/agent-skills",
         "starHistory": "https://www.star-history.com/addyosmani/agent-skills",
-        "weeklyStars": 1513,
+        "weeklyStars": 1508,
         "weeklyPushes": 0,
-        "totalStars": 125728,
+        "totalStars": 125873,
         "description": "Production-grade engineering skills for AI coding agents.",
         "intro": "Production-grade engineering skills for AI coding agents.",
         "topics": [
@@ -1743,47 +1743,17 @@
         "dailyStars": null,
         "dailyScannedPages": 0,
         "dailySource": "github.com stargazers API",
-        "dailySince": "2026-12-19T05:29:16.459Z",
-        "dailyError": "403 Forbidden for https://api.github.com/repos/addyosmani/agent-skills/stargazers?per_page=100&page=1258: {\"message\":\"Resource not accessible by integration\",\"documentation_url\":\"https://docs.github.com/rest/activity/starring#list-stargazers\",\"status\":\"403\"}"
-      },
-      {
-        "kind": "skill",
-        "name": "JuliusBrussee/caveman",
-        "github": "https://github.com/JuliusBrussee/caveman",
-        "starHistory": "https://www.star-history.com/JuliusBrussee/caveman",
-        "weeklyStars": 1432,
-        "weeklyPushes": 0,
-        "totalStars": 127590,
-        "description": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
-        "intro": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
-        "topics": [
-          "ai",
-          "anthropic",
-          "caveman",
-          "claude",
-          "claude-code",
-          "llm",
-          "meme",
-          "prompt-engineering",
-          "skill",
-          "tokens"
-        ],
-        "language": "Go",
-        "source": "star-history.com",
-        "dailyStars": null,
-        "dailyScannedPages": 0,
-        "dailySource": "github.com stargazers API",
-        "dailySince": "2026-12-19T05:29:16.459Z",
-        "dailyError": "403 Forbidden for https://api.github.com/repos/JuliusBrussee/caveman/stargazers?per_page=100&page=1276: {\"message\":\"Resource not accessible by integration\",\"documentation_url\":\"https://docs.github.com/rest/activity/starring#list-stargazers\",\"status\":\"403\"}"
+        "dailySince": "2026-12-20T06:01:13.295Z",
+        "dailyError": "403 Forbidden for https://api.github.com/repos/addyosmani/agent-skills/stargazers?per_page=100&page=1259: {\"message\":\"Resource not accessible by integration\",\"documentation_url\":\"https://docs.github.com/rest/activity/starring#list-stargazers\",\"status\":\"403\"}"
       },
       {
         "kind": "mcp",
         "name": "0x4m4/hexstrike-ai",
         "github": "https://github.com/0x4m4/hexstrike-ai",
         "starHistory": "https://www.star-history.com/0x4m4/hexstrike-ai",
-        "weeklyStars": 968,
+        "weeklyStars": 1489,
         "weeklyPushes": 0,
-        "totalStars": 15501,
+        "totalStars": 16085,
         "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
         "intro": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerabil...",
         "topics": [
@@ -1813,17 +1783,47 @@
         "dailyStars": null,
         "dailyScannedPages": 0,
         "dailySource": "github.com stargazers API",
-        "dailySince": "2026-12-19T05:29:16.459Z",
-        "dailyError": "403 Forbidden for https://api.github.com/repos/0x4m4/hexstrike-ai/stargazers?per_page=100&page=156: {\"message\":\"Resource not accessible by integration\",\"documentation_url\":\"https://docs.github.com/rest/activity/starring#list-stargazers\",\"status\":\"403\"}"
+        "dailySince": "2026-12-20T06:01:13.295Z",
+        "dailyError": "403 Forbidden for https://api.github.com/repos/0x4m4/hexstrike-ai/stargazers?per_page=100&page=161: {\"message\":\"Resource not accessible by integration\",\"documentation_url\":\"https://docs.github.com/rest/activity/starring#list-stargazers\",\"status\":\"403\"}"
+      },
+      {
+        "kind": "skill",
+        "name": "JuliusBrussee/caveman",
+        "github": "https://github.com/JuliusBrussee/caveman",
+        "starHistory": "https://www.star-history.com/JuliusBrussee/caveman",
+        "weeklyStars": 1425,
+        "weeklyPushes": 0,
+        "totalStars": 127782,
+        "description": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
+        "intro": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
+        "topics": [
+          "ai",
+          "anthropic",
+          "caveman",
+          "claude",
+          "claude-code",
+          "llm",
+          "meme",
+          "prompt-engineering",
+          "skill",
+          "tokens"
+        ],
+        "language": "Go",
+        "source": "star-history.com",
+        "dailyStars": null,
+        "dailyScannedPages": 0,
+        "dailySource": "github.com stargazers API",
+        "dailySince": "2026-12-20T06:01:13.295Z",
+        "dailyError": "403 Forbidden for https://api.github.com/repos/JuliusBrussee/caveman/stargazers?per_page=100&page=1278: {\"message\":\"Resource not accessible by integration\",\"documentation_url\":\"https://docs.github.com/rest/activity/starring#list-stargazers\",\"status\":\"403\"}"
       },
       {
         "kind": "skill",
         "name": "vercel-labs/skills",
         "github": "https://github.com/vercel-labs/skills",
         "starHistory": "https://www.star-history.com/vercel-labs/skills",
-        "weeklyStars": 955,
+        "weeklyStars": 926,
         "weeklyPushes": 0,
-        "totalStars": 44258,
+        "totalStars": 44390,
         "description": "The open agent skills tool - npx skills",
         "intro": "The open agent skills tool - npx skills",
         "topics": [],
@@ -1832,17 +1832,17 @@
         "dailyStars": null,
         "dailyScannedPages": 0,
         "dailySource": "github.com stargazers API",
-        "dailySince": "2026-12-19T05:29:16.459Z",
-        "dailyError": "403 Forbidden for https://api.github.com/repos/vercel-labs/skills/stargazers?per_page=100&page=443: {\"message\":\"Resource not accessible by integration\",\"documentation_url\":\"https://docs.github.com/rest/activity/starring#list-stargazers\",\"status\":\"403\"}"
+        "dailySince": "2026-12-20T06:01:13.295Z",
+        "dailyError": "403 Forbidden for https://api.github.com/repos/vercel-labs/skills/stargazers?per_page=100&page=444: {\"message\":\"Resource not accessible by integration\",\"documentation_url\":\"https://docs.github.com/rest/activity/starring#list-stargazers\",\"status\":\"403\"}"
       },
       {
         "kind": "skill",
         "name": "Imbad0202/academic-research-skills",
         "github": "https://github.com/Imbad0202/academic-research-skills",
         "starHistory": "https://www.star-history.com/Imbad0202/academic-research-skills",
-        "weeklyStars": 694,
+        "weeklyStars": 720,
         "weeklyPushes": 0,
-        "totalStars": 61195,
+        "totalStars": 61277,
         "description": "Academic Research Skills for Claude Code: research → write → review → revise → finalize",
         "intro": "Academic Research Skills for Claude Code: research → write → review → revise → finalize",
         "topics": [
@@ -1860,8 +1860,8 @@
         "dailyStars": null,
         "dailyScannedPages": 0,
         "dailySource": "github.com stargazers API",
-        "dailySince": "2026-12-19T05:29:16.459Z",
-        "dailyError": "403 Forbidden for https://api.github.com/repos/Imbad0202/academic-research-skills/stargazers?per_page=100&page=612: {\"message\":\"Resource not accessible by integration\",\"documentation_url\":\"https://docs.github.com/rest/activity/starring#list-stargazers\",\"status\":\"403\"}"
+        "dailySince": "2026-12-20T06:01:13.295Z",
+        "dailyError": "403 Forbidden for https://api.github.com/repos/Imbad0202/academic-research-skills/stargazers?per_page=100&page=613: {\"message\":\"Resource not accessible by integration\",\"documentation_url\":\"https://docs.github.com/rest/activity/starring#list-stargazers\",\"status\":\"403\"}"
       }
     ],
     "weeklySkills": [
@@ -1870,9 +1870,9 @@
         "name": "affaan-m/ECC",
         "github": "https://github.com/affaan-m/ECC",
         "starHistory": "https://www.star-history.com/affaan-m/ECC",
-        "weeklyStars": 3611,
+        "weeklyStars": 3574,
         "weeklyPushes": 0,
-        "totalStars": 324939,
+        "totalStars": 325528,
         "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
         "intro": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
         "topics": [
@@ -1890,17 +1890,17 @@
         "dailyStars": null,
         "dailyScannedPages": 0,
         "dailySource": "github.com stargazers API",
-        "dailySince": "2026-12-19T05:29:16.459Z",
-        "dailyError": "403 Forbidden for https://api.github.com/repos/affaan-m/ECC/stargazers?per_page=100&page=3250: {\"message\":\"Resource not accessible by integration\",\"documentation_url\":\"https://docs.github.com/rest/activity/starring#list-stargazers\",\"status\":\"403\"}"
+        "dailySince": "2026-12-20T06:01:13.295Z",
+        "dailyError": "403 Forbidden for https://api.github.com/repos/affaan-m/ECC/stargazers?per_page=100&page=3256: {\"message\":\"Resource not accessible by integration\",\"documentation_url\":\"https://docs.github.com/rest/activity/starring#list-stargazers\",\"status\":\"403\"}"
       },
       {
         "kind": "skill",
         "name": "nextlevelbuilder/ui-ux-pro-max-skill",
         "github": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
         "starHistory": "https://www.star-history.com/nextlevelbuilder/ui-ux-pro-max-skill",
-        "weeklyStars": 2849,
+        "weeklyStars": 2867,
         "weeklyPushes": 0,
-        "totalStars": 165572,
+        "totalStars": 165924,
         "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
         "intro": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
         "topics": [
@@ -1929,17 +1929,17 @@
         "dailyStars": null,
         "dailyScannedPages": 0,
         "dailySource": "github.com stargazers API",
-        "dailySince": "2026-12-19T05:29:16.459Z",
-        "dailyError": "403 Forbidden for https://api.github.com/repos/nextlevelbuilder/ui-ux-pro-max-skill/stargazers?per_page=100&page=1656: {\"message\":\"Resource not accessible by integration\",\"documentation_url\":\"https://docs.github.com/rest/activity/starring#list-stargazers\",\"status\":\"403\"}"
+        "dailySince": "2026-12-20T06:01:13.295Z",
+        "dailyError": "403 Forbidden for https://api.github.com/repos/nextlevelbuilder/ui-ux-pro-max-skill/stargazers?per_page=100&page=1660: {\"message\":\"Resource not accessible by integration\",\"documentation_url\":\"https://docs.github.com/rest/activity/starring#list-stargazers\",\"status\":\"403\"}"
       },
       {
         "kind": "skill",
         "name": "Leonxlnx/taste-skill",
         "github": "https://github.com/Leonxlnx/taste-skill",
         "starHistory": "https://www.star-history.com/Leonxlnx/taste-skill",
-        "weeklyStars": 2785,
+        "weeklyStars": 2779,
         "weeklyPushes": 1,
-        "totalStars": 131246,
+        "totalStars": 131558,
         "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
         "intro": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
         "topics": [
@@ -1960,17 +1960,17 @@
         "dailyStars": null,
         "dailyScannedPages": 0,
         "dailySource": "github.com stargazers API",
-        "dailySince": "2026-12-19T05:29:16.459Z",
-        "dailyError": "403 Forbidden for https://api.github.com/repos/Leonxlnx/taste-skill/stargazers?per_page=100&page=1313: {\"message\":\"Resource not accessible by integration\",\"documentation_url\":\"https://docs.github.com/rest/activity/starring#list-stargazers\",\"status\":\"403\"}"
+        "dailySince": "2026-12-20T06:01:13.295Z",
+        "dailyError": "403 Forbidden for https://api.github.com/repos/Leonxlnx/taste-skill/stargazers?per_page=100&page=1316: {\"message\":\"Resource not accessible by integration\",\"documentation_url\":\"https://docs.github.com/rest/activity/starring#list-stargazers\",\"status\":\"403\"}"
       },
       {
         "kind": "skill",
         "name": "blader/humanizer",
         "github": "https://github.com/blader/humanizer",
         "starHistory": "https://www.star-history.com/blader/humanizer",
-        "weeklyStars": 2666,
+        "weeklyStars": 2667,
         "weeklyPushes": 0,
-        "totalStars": 82402,
+        "totalStars": 82737,
         "description": "Agent skill that removes signs of AI-generated writing from text",
         "intro": "Agent skill that removes signs of AI-generated writing from text",
         "topics": [
@@ -1993,17 +1993,17 @@
         "dailyStars": null,
         "dailyScannedPages": 0,
         "dailySource": "github.com stargazers API",
-        "dailySince": "2026-12-19T05:29:16.459Z",
-        "dailyError": "403 Forbidden for https://api.github.com/repos/blader/humanizer/stargazers?per_page=100&page=825: {\"message\":\"Resource not accessible by integration\",\"documentation_url\":\"https://docs.github.com/rest/activity/starring#list-stargazers\",\"status\":\"403\"}"
+        "dailySince": "2026-12-20T06:01:13.295Z",
+        "dailyError": "403 Forbidden for https://api.github.com/repos/blader/humanizer/stargazers?per_page=100&page=828: {\"message\":\"Resource not accessible by integration\",\"documentation_url\":\"https://docs.github.com/rest/activity/starring#list-stargazers\",\"status\":\"403\"}"
       },
       {
         "kind": "skill",
         "name": "mvanhorn/last30days-skill",
         "github": "https://github.com/mvanhorn/last30days-skill",
         "starHistory": "https://www.star-history.com/mvanhorn/last30days-skill",
-        "weeklyStars": 2173,
+        "weeklyStars": 2094,
         "weeklyPushes": 0,
-        "totalStars": 85811,
+        "totalStars": 86060,
         "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
         "intro": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
         "topics": [
@@ -2033,17 +2033,17 @@
         "dailyStars": null,
         "dailyScannedPages": 0,
         "dailySource": "github.com stargazers API",
-        "dailySince": "2026-12-19T05:29:16.459Z",
-        "dailyError": "403 Forbidden for https://api.github.com/repos/mvanhorn/last30days-skill/stargazers?per_page=100&page=859: {\"message\":\"Resource not accessible by integration\",\"documentation_url\":\"https://docs.github.com/rest/activity/starring#list-stargazers\",\"status\":\"403\"}"
+        "dailySince": "2026-12-20T06:01:13.295Z",
+        "dailyError": "403 Forbidden for https://api.github.com/repos/mvanhorn/last30days-skill/stargazers?per_page=100&page=861: {\"message\":\"Resource not accessible by integration\",\"documentation_url\":\"https://docs.github.com/rest/activity/starring#list-stargazers\",\"status\":\"403\"}"
       },
       {
         "kind": "skill",
         "name": "addyosmani/agent-skills",
         "github": "https://github.com/addyosmani/agent-skills",
         "starHistory": "https://www.star-history.com/addyosmani/agent-skills",
-        "weeklyStars": 1513,
+        "weeklyStars": 1508,
         "weeklyPushes": 0,
-        "totalStars": 125728,
+        "totalStars": 125873,
         "description": "Production-grade engineering skills for AI coding agents.",
         "intro": "Production-grade engineering skills for AI coding agents.",
         "topics": [
@@ -2059,17 +2059,17 @@
         "dailyStars": null,
         "dailyScannedPages": 0,
         "dailySource": "github.com stargazers API",
-        "dailySince": "2026-12-19T05:29:16.459Z",
-        "dailyError": "403 Forbidden for https://api.github.com/repos/addyosmani/agent-skills/stargazers?per_page=100&page=1258: {\"message\":\"Resource not accessible by integration\",\"documentation_url\":\"https://docs.github.com/rest/activity/starring#list-stargazers\",\"status\":\"403\"}"
+        "dailySince": "2026-12-20T06:01:13.295Z",
+        "dailyError": "403 Forbidden for https://api.github.com/repos/addyosmani/agent-skills/stargazers?per_page=100&page=1259: {\"message\":\"Resource not accessible by integration\",\"documentation_url\":\"https://docs.github.com/rest/activity/starring#list-stargazers\",\"status\":\"403\"}"
       },
       {
         "kind": "skill",
         "name": "JuliusBrussee/caveman",
         "github": "https://github.com/JuliusBrussee/caveman",
         "starHistory": "https://www.star-history.com/JuliusBrussee/caveman",
-        "weeklyStars": 1432,
+        "weeklyStars": 1425,
         "weeklyPushes": 0,
-        "totalStars": 127590,
+        "totalStars": 127782,
         "description": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
         "intro": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
         "topics": [
@@ -2089,17 +2089,17 @@
         "dailyStars": null,
         "dailyScannedPages": 0,
         "dailySource": "github.com stargazers API",
-        "dailySince": "2026-12-19T05:29:16.459Z",
-        "dailyError": "403 Forbidden for https://api.github.com/repos/JuliusBrussee/caveman/stargazers?per_page=100&page=1276: {\"message\":\"Resource not accessible by integration\",\"documentation_url\":\"https://docs.github.com/rest/activity/starring#list-stargazers\",\"status\":\"403\"}"
+        "dailySince": "2026-12-20T06:01:13.295Z",
+        "dailyError": "403 Forbidden for https://api.github.com/repos/JuliusBrussee/caveman/stargazers?per_page=100&page=1278: {\"message\":\"Resource not accessible by integration\",\"documentation_url\":\"https://docs.github.com/rest/activity/starring#list-stargazers\",\"status\":\"403\"}"
       },
       {
         "kind": "skill",
         "name": "vercel-labs/skills",
         "github": "https://github.com/vercel-labs/skills",
         "starHistory": "https://www.star-history.com/vercel-labs/skills",
-        "weeklyStars": 955,
+        "weeklyStars": 926,
         "weeklyPushes": 0,
-        "totalStars": 44258,
+        "totalStars": 44390,
         "description": "The open agent skills tool - npx skills",
         "intro": "The open agent skills tool - npx skills",
         "topics": [],
@@ -2108,17 +2108,17 @@
         "dailyStars": null,
         "dailyScannedPages": 0,
         "dailySource": "github.com stargazers API",
-        "dailySince": "2026-12-19T05:29:16.459Z",
-        "dailyError": "403 Forbidden for https://api.github.com/repos/vercel-labs/skills/stargazers?per_page=100&page=443: {\"message\":\"Resource not accessible by integration\",\"documentation_url\":\"https://docs.github.com/rest/activity/starring#list-stargazers\",\"status\":\"403\"}"
+        "dailySince": "2026-12-20T06:01:13.295Z",
+        "dailyError": "403 Forbidden for https://api.github.com/repos/vercel-labs/skills/stargazers?per_page=100&page=444: {\"message\":\"Resource not accessible by integration\",\"documentation_url\":\"https://docs.github.com/rest/activity/starring#list-stargazers\",\"status\":\"403\"}"
       },
       {
         "kind": "skill",
         "name": "Imbad0202/academic-research-skills",
         "github": "https://github.com/Imbad0202/academic-research-skills",
         "starHistory": "https://www.star-history.com/Imbad0202/academic-research-skills",
-        "weeklyStars": 694,
+        "weeklyStars": 720,
         "weeklyPushes": 0,
-        "totalStars": 61195,
+        "totalStars": 61277,
         "description": "Academic Research Skills for Claude Code: research → write → review → revise → finalize",
         "intro": "Academic Research Skills for Claude Code: research → write → review → revise → finalize",
         "topics": [
@@ -2136,17 +2136,17 @@
         "dailyStars": null,
         "dailyScannedPages": 0,
         "dailySource": "github.com stargazers API",
-        "dailySince": "2026-12-19T05:29:16.459Z",
-        "dailyError": "403 Forbidden for https://api.github.com/repos/Imbad0202/academic-research-skills/stargazers?per_page=100&page=612: {\"message\":\"Resource not accessible by integration\",\"documentation_url\":\"https://docs.github.com/rest/activity/starring#list-stargazers\",\"status\":\"403\"}"
+        "dailySince": "2026-12-20T06:01:13.295Z",
+        "dailyError": "403 Forbidden for https://api.github.com/repos/Imbad0202/academic-research-skills/stargazers?per_page=100&page=613: {\"message\":\"Resource not accessible by integration\",\"documentation_url\":\"https://docs.github.com/rest/activity/starring#list-stargazers\",\"status\":\"403\"}"
       },
       {
         "kind": "skill",
         "name": "anthropics/claude-plugins-official",
         "github": "https://github.com/anthropics/claude-plugins-official",
         "starHistory": "https://www.star-history.com/anthropics/claude-plugins-official",
-        "weeklyStars": 558,
+        "weeklyStars": 549,
         "weeklyPushes": 0,
-        "totalStars": 50218,
+        "totalStars": 50291,
         "description": "Official, Anthropic-managed directory of high quality Claude Code Plugins.",
         "intro": "Official, Anthropic-managed directory of high quality Claude Code Plugins.",
         "topics": [
@@ -2159,7 +2159,7 @@
         "dailyStars": null,
         "dailyScannedPages": 0,
         "dailySource": "github.com stargazers API",
-        "dailySince": "2026-12-19T05:29:16.459Z",
+        "dailySince": "2026-12-20T06:01:13.295Z",
         "dailyError": "403 Forbidden for https://api.github.com/repos/anthropics/claude-plugins-official/stargazers?per_page=100&page=503: {\"message\":\"Resource not accessible by integration\",\"documentation_url\":\"https://docs.github.com/rest/activity/starring#list-stargazers\",\"status\":\"403\"}"
       }
     ],
@@ -2169,9 +2169,9 @@
         "name": "0x4m4/hexstrike-ai",
         "github": "https://github.com/0x4m4/hexstrike-ai",
         "starHistory": "https://www.star-history.com/0x4m4/hexstrike-ai",
-        "weeklyStars": 968,
+        "weeklyStars": 1489,
         "weeklyPushes": 0,
-        "totalStars": 15501,
+        "totalStars": 16085,
         "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
         "intro": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerabil...",
         "topics": [
@@ -2201,17 +2201,17 @@
         "dailyStars": null,
         "dailyScannedPages": 0,
         "dailySource": "github.com stargazers API",
-        "dailySince": "2026-12-19T05:29:16.459Z",
-        "dailyError": "403 Forbidden for https://api.github.com/repos/0x4m4/hexstrike-ai/stargazers?per_page=100&page=156: {\"message\":\"Resource not accessible by integration\",\"documentation_url\":\"https://docs.github.com/rest/activity/starring#list-stargazers\",\"status\":\"403\"}"
+        "dailySince": "2026-12-20T06:01:13.295Z",
+        "dailyError": "403 Forbidden for https://api.github.com/repos/0x4m4/hexstrike-ai/stargazers?per_page=100&page=161: {\"message\":\"Resource not accessible by integration\",\"documentation_url\":\"https://docs.github.com/rest/activity/starring#list-stargazers\",\"status\":\"403\"}"
       },
       {
         "kind": "mcp",
         "name": "ChromeDevTools/chrome-devtools-mcp",
         "github": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
         "starHistory": "https://www.star-history.com/ChromeDevTools/chrome-devtools-mcp",
-        "weeklyStars": 576,
+        "weeklyStars": 519,
         "weeklyPushes": 0,
-        "totalStars": 63955,
+        "totalStars": 63991,
         "description": "Chrome DevTools for coding agents",
         "intro": "Chrome DevTools for coding agents",
         "topics": [
@@ -2229,39 +2229,17 @@
         "dailyStars": null,
         "dailyScannedPages": 0,
         "dailySource": "github.com stargazers API",
-        "dailySince": "2026-12-19T05:29:16.459Z",
+        "dailySince": "2026-12-20T06:01:13.295Z",
         "dailyError": "403 Forbidden for https://api.github.com/repos/ChromeDevTools/chrome-devtools-mcp/stargazers?per_page=100&page=640: {\"message\":\"Resource not accessible by integration\",\"documentation_url\":\"https://docs.github.com/rest/activity/starring#list-stargazers\",\"status\":\"403\"}"
-      },
-      {
-        "kind": "mcp",
-        "name": "punkpeye/awesome-mcp-servers",
-        "github": "https://github.com/punkpeye/awesome-mcp-servers",
-        "starHistory": "https://www.star-history.com/punkpeye/awesome-mcp-servers",
-        "weeklyStars": 334,
-        "weeklyPushes": 0,
-        "totalStars": 99368,
-        "description": "A collection of MCP servers.",
-        "intro": "A collection of MCP servers.",
-        "topics": [
-          "ai",
-          "mcp"
-        ],
-        "language": "",
-        "source": "star-history.com",
-        "dailyStars": null,
-        "dailyScannedPages": 0,
-        "dailySource": "github.com stargazers API",
-        "dailySince": "2026-12-19T05:29:16.459Z",
-        "dailyError": "403 Forbidden for https://api.github.com/repos/punkpeye/awesome-mcp-servers/stargazers?per_page=100&page=994: {\"message\":\"Resource not accessible by integration\",\"documentation_url\":\"https://docs.github.com/rest/activity/starring#list-stargazers\",\"status\":\"403\"}"
       },
       {
         "kind": "mcp",
         "name": "microsoft/playwright-mcp",
         "github": "https://github.com/microsoft/playwright-mcp",
         "starHistory": "https://www.star-history.com/microsoft/playwright-mcp",
-        "weeklyStars": 325,
+        "weeklyStars": 313,
         "weeklyPushes": 0,
-        "totalStars": 41231,
+        "totalStars": 41264,
         "description": "Playwright MCP server",
         "intro": "Playwright MCP server",
         "topics": [
@@ -2273,17 +2251,39 @@
         "dailyStars": null,
         "dailyScannedPages": 0,
         "dailySource": "github.com stargazers API",
-        "dailySince": "2026-12-19T05:29:16.459Z",
+        "dailySince": "2026-12-20T06:01:13.295Z",
         "dailyError": "403 Forbidden for https://api.github.com/repos/microsoft/playwright-mcp/stargazers?per_page=100&page=413: {\"message\":\"Resource not accessible by integration\",\"documentation_url\":\"https://docs.github.com/rest/activity/starring#list-stargazers\",\"status\":\"403\"}"
+      },
+      {
+        "kind": "mcp",
+        "name": "punkpeye/awesome-mcp-servers",
+        "github": "https://github.com/punkpeye/awesome-mcp-servers",
+        "starHistory": "https://www.star-history.com/punkpeye/awesome-mcp-servers",
+        "weeklyStars": 310,
+        "weeklyPushes": 0,
+        "totalStars": 99398,
+        "description": "A collection of MCP servers.",
+        "intro": "A collection of MCP servers.",
+        "topics": [
+          "ai",
+          "mcp"
+        ],
+        "language": "",
+        "source": "star-history.com",
+        "dailyStars": null,
+        "dailyScannedPages": 0,
+        "dailySource": "github.com stargazers API",
+        "dailySince": "2026-12-20T06:01:13.295Z",
+        "dailyError": "403 Forbidden for https://api.github.com/repos/punkpeye/awesome-mcp-servers/stargazers?per_page=100&page=994: {\"message\":\"Resource not accessible by integration\",\"documentation_url\":\"https://docs.github.com/rest/activity/starring#list-stargazers\",\"status\":\"403\"}"
       },
       {
         "kind": "mcp",
         "name": "modelcontextprotocol/servers",
         "github": "https://github.com/modelcontextprotocol/servers",
         "starHistory": "https://www.star-history.com/modelcontextprotocol/servers",
-        "weeklyStars": 265,
+        "weeklyStars": 261,
         "weeklyPushes": 1,
-        "totalStars": 93016,
+        "totalStars": 93028,
         "description": "Model Context Protocol Reference Servers",
         "intro": "Model Context Protocol Reference Servers",
         "topics": [],
@@ -2292,7 +2292,7 @@
         "dailyStars": null,
         "dailyScannedPages": 0,
         "dailySource": "github.com stargazers API",
-        "dailySince": "2026-12-19T05:29:16.459Z",
+        "dailySince": "2026-12-20T06:01:13.295Z",
         "dailyError": "403 Forbidden for https://api.github.com/repos/modelcontextprotocol/servers/stargazers?per_page=100&page=931: {\"message\":\"Resource not accessible by integration\",\"documentation_url\":\"https://docs.github.com/rest/activity/starring#list-stargazers\",\"status\":\"403\"}"
       },
       {
@@ -2300,9 +2300,9 @@
         "name": "github/github-mcp-server",
         "github": "https://github.com/github/github-mcp-server",
         "starHistory": "https://www.star-history.com/github/github-mcp-server",
-        "weeklyStars": 202,
+        "weeklyStars": 204,
         "weeklyPushes": 0,
-        "totalStars": 35397,
+        "totalStars": 35426,
         "description": "GitHub's official MCP Server",
         "intro": "GitHub's official MCP Server",
         "topics": [
@@ -2315,17 +2315,17 @@
         "dailyStars": null,
         "dailyScannedPages": 0,
         "dailySource": "github.com stargazers API",
-        "dailySince": "2026-12-19T05:29:16.459Z",
-        "dailyError": "403 Forbidden for https://api.github.com/repos/github/github-mcp-server/stargazers?per_page=100&page=354: {\"message\":\"Resource not accessible by integration\",\"documentation_url\":\"https://docs.github.com/rest/activity/starring#list-stargazers\",\"status\":\"403\"}"
+        "dailySince": "2026-12-20T06:01:13.295Z",
+        "dailyError": "403 Forbidden for https://api.github.com/repos/github/github-mcp-server/stargazers?per_page=100&page=355: {\"message\":\"Resource not accessible by integration\",\"documentation_url\":\"https://docs.github.com/rest/activity/starring#list-stargazers\",\"status\":\"403\"}"
       },
       {
         "kind": "mcp",
         "name": "mobile-next/mobile-mcp",
         "github": "https://github.com/mobile-next/mobile-mcp",
         "starHistory": "https://www.star-history.com/mobile-next/mobile-mcp",
-        "weeklyStars": 169,
+        "weeklyStars": 161,
         "weeklyPushes": 0,
-        "totalStars": 11462,
+        "totalStars": 11473,
         "description": "Mobile MCP: let AI agents drive your iOS and Android apps. MCP server for simulators, emulators and real devices. Works with Claude Code, Codex, Cursor and any MCP client.",
         "intro": "Mobile MCP: let AI agents drive your iOS and Android apps. MCP server for simulators, emulators and real devices. Works with Claude Code, Codex, Cursor and any MCP client.",
         "topics": [
@@ -2353,7 +2353,7 @@
         "dailyStars": null,
         "dailyScannedPages": 0,
         "dailySource": "github.com stargazers API",
-        "dailySince": "2026-12-19T05:29:16.459Z",
+        "dailySince": "2026-12-20T06:01:13.295Z",
         "dailyError": "403 Forbidden for https://api.github.com/repos/mobile-next/mobile-mcp/stargazers?per_page=100&page=115: {\"message\":\"Resource not accessible by integration\",\"documentation_url\":\"https://docs.github.com/rest/activity/starring#list-stargazers\",\"status\":\"403\"}"
       },
       {
@@ -2363,7 +2363,7 @@
         "starHistory": "https://www.star-history.com/xpzouying/xiaohongshu-mcp",
         "weeklyStars": 133,
         "weeklyPushes": 0,
-        "totalStars": 17799,
+        "totalStars": 17816,
         "description": "MCP for xiaohongshu.com",
         "intro": "MCP for xiaohongshu.com",
         "topics": [
@@ -2376,17 +2376,17 @@
         "dailyStars": null,
         "dailyScannedPages": 0,
         "dailySource": "github.com stargazers API",
-        "dailySince": "2026-12-19T05:29:16.459Z",
-        "dailyError": "403 Forbidden for https://api.github.com/repos/xpzouying/xiaohongshu-mcp/stargazers?per_page=100&page=178: {\"message\":\"Resource not accessible by integration\",\"documentation_url\":\"https://docs.github.com/rest/activity/starring#list-stargazers\",\"status\":\"403\"}"
+        "dailySince": "2026-12-20T06:01:13.295Z",
+        "dailyError": "403 Forbidden for https://api.github.com/repos/xpzouying/xiaohongshu-mcp/stargazers?per_page=100&page=179: {\"message\":\"Resource not accessible by integration\",\"documentation_url\":\"https://docs.github.com/rest/activity/starring#list-stargazers\",\"status\":\"403\"}"
       },
       {
         "kind": "mcp",
         "name": "PrefectHQ/fastmcp",
         "github": "https://github.com/PrefectHQ/fastmcp",
         "starHistory": "https://www.star-history.com/PrefectHQ/fastmcp",
-        "weeklyStars": 119,
+        "weeklyStars": 113,
         "weeklyPushes": 4,
-        "totalStars": 29060,
+        "totalStars": 29067,
         "description": "🚀 The fast, Pythonic way to build MCP servers and clients.",
         "intro": "🚀 The fast, Pythonic way to build MCP servers and clients.",
         "topics": [
@@ -2405,7 +2405,7 @@
         "dailyStars": null,
         "dailyScannedPages": 0,
         "dailySource": "github.com stargazers API",
-        "dailySince": "2026-12-19T05:29:16.459Z",
+        "dailySince": "2026-12-20T06:01:13.295Z",
         "dailyError": "403 Forbidden for https://api.github.com/repos/PrefectHQ/fastmcp/stargazers?per_page=100&page=291: {\"message\":\"Resource not accessible by integration\",\"documentation_url\":\"https://docs.github.com/rest/activity/starring#list-stargazers\",\"status\":\"403\"}"
       },
       {
@@ -2413,9 +2413,9 @@
         "name": "LaurieWired/GhidraMCP",
         "github": "https://github.com/LaurieWired/GhidraMCP",
         "starHistory": "https://www.star-history.com/LaurieWired/GhidraMCP",
-        "weeklyStars": 118,
+        "weeklyStars": 112,
         "weeklyPushes": 0,
-        "totalStars": 12344,
+        "totalStars": 12356,
         "description": "MCP Server for Ghidra",
         "intro": "MCP Server for Ghidra",
         "topics": [],
@@ -2424,7 +2424,7 @@
         "dailyStars": null,
         "dailyScannedPages": 0,
         "dailySource": "github.com stargazers API",
-        "dailySince": "2026-12-19T05:29:16.459Z",
+        "dailySince": "2026-12-20T06:01:13.295Z",
         "dailyError": "403 Forbidden for https://api.github.com/repos/LaurieWired/GhidraMCP/stargazers?per_page=100&page=124: {\"message\":\"Resource not accessible by integration\",\"documentation_url\":\"https://docs.github.com/rest/activity/starring#list-stargazers\",\"status\":\"403\"}"
       }
     ]
